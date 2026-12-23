@@ -1,0 +1,19 @@
+# ignore app cache folder
+.cache/
+
+# API 金鑰及環境設定
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系統檔案
+.DS_Store
+
+# 暫存檔
+*.log
